@@ -10,6 +10,19 @@ permalink: /job_highlights
 ---
 
 
+<br><br>
+<span style="font-size: 1.5em;"><strong> The Institute for Integrative Biology of the Cell (I2BC) is recruiting new teams leader - application deadline: February 14th 2027 </strong> </span><br> 
+
+More info available here https://www.i2bc.paris-saclay.fr/join-i2bc/team-leaders/
+
+<img src="/assets/img/2027-I2BC-call-team-leaders.pdf" alt="2027-I2BC-call-team-leaders.pdf" width="400">
+
+<span style="font-size: 1.5em;"><strong>---</strong></span><br>
+
+
+
+
+
 
 
 <br><br>
